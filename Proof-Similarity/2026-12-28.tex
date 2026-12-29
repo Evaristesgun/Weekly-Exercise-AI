@@ -1,0 +1,68 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=.87in,headheight=15pt,headsep=14pt,footskip=24pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{183548}
+\definecolor{teal}{HTML}{04655E}
+\definecolor{wash}{HTML}{EAF4F1}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\sffamily\small\color{ink}WEEKLY EXERCISE \quad / \quad 28 DEC 2026}
+\rhead{\sffamily\small\color{teal}PROOF SIMILARITY \quad 1 / 6}
+\lfoot{\sffamily\small\color{ink}Study note \quad / \quad Keep the issued questions and tests.}
+\rfoot{\sffamily\small\color{teal}No separate submission}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{2em}
+\newcommand{\sect}[1]{\par\smallskip{\large\sffamily\bfseries\color{teal}#1}\par}
+\hypersetup{colorlinks=true,urlcolor=teal}
+\begin{document}
+{\LARGE\sffamily\bfseries\color{ink}Same claim, different proof}\par
+\colorbox{wash}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\small
+\textbf{Use during the existing oral recap, or skip.} Main 95 min, C1 10 min.
+No added question, code, reading requirement or change in grading.
+The times on the sheets are reference thinking times.}}
+
+\sect{What makes two steps similar?}
+Record the state before the step, the action, the obstacle it removes, the
+conditions it needs and what remains to prove. A local match shares an
+action and its mathematical role. Two proofs can share a topic or cite the
+same lemma for different reasons.
+
+\sect{One worked comparison}
+Fix the claim $xy\leq 1$ for $x,y>0$ with $x+y=2$. Keep both candidates
+fixed. Only the proof of the claim changes.
+
+\textbf{Candidate A.} The inequality $2uv\leq u^2+v^2$ follows by
+expressing the gap as $(u-v)^2$.
+
+\textbf{Candidate B.} For $a,b,c>0$, apply concavity of $\log$ to their
+mean, then exponentiate to bound $(abc)^{1/3}$ by $(a+b+c)/3$.
+
+\textbf{Route 1.} $1-xy=(x-y)^2/4\geq0$. Match A. The square certifies
+the sign of the gap. The identity for this route uses the fixed sum.
+
+\textbf{Route 2.} $(\log x+\log y)/2\leq\log((x+y)/2)=0$. Match B.
+A nonlinear product becomes an average of logarithms. This route needs
+positive inputs and uses two equal weights.
+
+\sect{How to record the judgment}
+Choose A, B, a tie, or neither. Record uncertainty separately. Point to a
+step in each proof, explain the common purpose and name one condition that
+does not carry over automatically. A reviewer can reject the proposed match.
+For an independently confirmed reversal, keep both signed margins
+\[
+ d_1=s(q_1,A)-s(q_1,B),\qquad d_2=s(q_2,B)-s(q_2,A).
+\]
+A model passes this group only when \emph{both} exceed the fixed numerical
+tolerance. A tie fails. The same statement alone gives the same ranking twice.
+
+\sect{Where this connects to the issued sheet}
+\textbf{P2.} The unit observed and the unit of interest can differ. A pool
+of proof pairs can give one theorem many chances to appear.
+
+\textbf{P4 and P5.} Reuse the existing explanation of which information can
+travel. A retrieval encoder can see both directions inside one proof.
+Textor keeps causal attention. Row normalization, padding and pooling
+answer different questions.
+
+{\small\color{ink}P3 and C1 stay as issued. Method similarity is a hypothesis
+about retrieval. Help on a new problem needs a separate test.}
+\end{document}
